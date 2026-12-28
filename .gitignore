@@ -1,0 +1,7 @@
+input/*
+!input/README.md
+output/
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
